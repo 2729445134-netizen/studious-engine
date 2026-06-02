@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/ClaudeUser/.claude/**)",
+      "Bash(cp \"F:/.claude/projects/C--Users-tukang0801/memory/\"*.md \"/c/Users/ClaudeUser/.claude/projects/C--Users-tukang0801/memory/\" && echo \"记忆文件复制完成\")",
+      "Bash(cp -r \"F:/.claude/scheduled-tasks/.\" \"C:/Users/ClaudeUser/.claude/scheduled-tasks/\")",
+      "Bash(cp \"F:/.claude/projects/C--Users-tukang0801/CLAUDE.md\" \"C:/Users/ClaudeUser/.claude/projects/C--Users-tukang0801/CLAUDE.md\")",
+      "Bash(cp \"F:/.claude/projects/C--Users-tukang0801/头脑风暴.md\" \"C:/Users/ClaudeUser/.claude/projects/C--Users-tukang0801/头脑风暴.md\")",
+      "Bash(cp \"F:/.claude/projects/C--Users-tukang0801/雅思小课堂开课啦.md\" \"C:/Users/ClaudeUser/.claude/projects/C--Users-tukang0801/雅思小课堂开课啦.md\")",
+      "Bash(npm --version)",
+      "Bash(ls \"C:/Users/ClaudeUser/AppData/Roaming/Claude/\" 2>/dev/null || echo \"目录不存在\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('server.py'\\).read\\(\\)\\); print\\('语法检查通过'\\)\")",
+      "Bash(python C:/CLAUDE/mcp-trade/server.py)",
+      "Bash(python3 C:/CLAUDE/mcp-trade/server.py)",
+      "Bash(where python *)",
+      "Bash(where python3 *)",
+      "Bash(where py *)",
+      "Bash(where uv *)",
+      "Bash(ls \"C:/Users/claudeuser/AppData/Roaming/Claude/\" 2>&1)",
+      "Bash(python -c \"import pdfplumber; print\\('pdfplumber: OK'\\)\")",
+      "Bash(pdftotext -f 1 -l 12 \"D:/外贸/2025 Chitek New Energy Product Catalogue\\(1\\).pdf\" -)",
+      "Bash(pdftotext \"D:/外贸/2025 Chitek New Energy Product Catalogue\\(1\\).pdf\" -)",
+      "Bash(pdftotext -f 13 -l 24 \"D:/外贸/2025 Chitek New Energy Product Catalogue\\(1\\).pdf\" -)",
+      "Bash(pdftotext -f 15 -l 20 \"D:/外贸/2025 Chitek New Energy Product Catalogue\\(1\\).pdf\" -)",
+      "Bash(pdftotext \"D:/外贸/2025 Chitek New Energy Product Catalogue\\(1\\).pdf\" /tmp/chitek_full.txt)",
+      "Read(//tmp/**)",
+      "Bash(ls -la /c/Users/tukang0801/AppData/Local/Programs/Python/)",
+      "Bash(ffprobe -v quiet -print_format json -show_format -show_streams \"D:/外贸/linkedin 6.2内容资料库/7fa15e50af0235d16a79756d51bbc662.mp4\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); s=d['streams'][0]; f=d['format']; print\\(f'时长: {float\\(f[\\\\\"duration\\\\\"]\\):.1f}秒, 分辨率: {s[\\\\\"width\\\\\"]}x{s[\\\\\"height\\\\\"]}, 大小: {int\\(f[\\\\\"size\\\\\"]\\)//1024}KB'\\)\")",
+      "Bash(ffprobe -version)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
